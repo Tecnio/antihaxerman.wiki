@@ -10,4 +10,6 @@ You can utilize it as shown below.
 # Punish Event
 AntiHaxerman has a punish event which is called when a player has been violated enough to get punished. Using this event you can get information about that punishment.
 
+You can utilize it as shown below.
+
 ![](https://i.imgur.com/od3VHo6.png)
