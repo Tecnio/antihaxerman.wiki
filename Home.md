@@ -1,4 +1,3 @@
 Welcome to the AntiHaxerman wiki!
 
-Quick Access:
-- API Documentation
+You can access anything you want from the sidebar right there ->
