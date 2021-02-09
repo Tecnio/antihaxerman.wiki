@@ -1,6 +1,6 @@
 Documentation for AntiHaxerman API.
 
-## WARNING
+# WARNING
 Before you try to listen to any of these events, you shall register the class as an event listener. You can use the guide below to learn how to create a listener.
 https://www.spigotmc.org/wiki/using-the-event-api/
 
