@@ -1,5 +1,9 @@
 Documentation for AntiHaxerman API.
 
+### WARNING
+Before you try to listen to any of these events, you shall register the class as an event listener. You can use the guide below to learn how to create a listener.
+https://www.spigotmc.org/wiki/using-the-event-api/
+
 # Flag Event
 AntiHaxerman has a flag event which is called when a violation has been added to a player. Using this event you can gain access to information about the flag.
 
