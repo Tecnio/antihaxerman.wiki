@@ -1,3 +1,3 @@
-Welcome to the AntiHaxerman wiki!
+# Welcome to the AntiHaxerman wiki!
 
-You can access anything you want from the sidebar right there ->
+This place is currently being worked on.
